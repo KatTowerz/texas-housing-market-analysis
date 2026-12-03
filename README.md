@@ -21,8 +21,12 @@ Random Forest provided lower prediction errors however Linear Regression capture
 
 
 Project Visualizations
+
 1.Texas Housing Trends (2009-2026)
 
-2.Texas vs. National Average Growth
+<img width="3094" height="1634" alt="texas_housing_trends" src="https://github.com/user-attachments/assets/ceaf6a8f-51c7-4e4a-833c-e7a321ddad47" />
 
+2.Texas vs. National Average Growth
+<img width="2367" height="1468" alt="texas_vs_national_growth" src="https://github.com/user-attachments/assets/551b0497-c838-4792-8f2f-81b5ff273f31" />
 3. Top 10 Home Value Locations vs. Texas
+<img width="3268" height="2068" alt="top_10_vs_texas" src="https://github.com/user-attachments/assets/8fbc8943-7cbf-42ec-aa7c-8a1ec30e5b97" />
