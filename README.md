@@ -18,3 +18,11 @@ Findings:
 Texas ranked 17th out of 51 in percentage growth.
 Homes increased ~108% between 2009 and 2026.
 Random Forest provided lower prediction errors however Linear Regression captured the general upward trend but struggled with the more recent fluctuations.
+
+
+Project Visualizations
+1.Texas Housing Trends (2009-2026)
+
+2.Texas vs. National Average Growth
+
+3. Top 10 Home Value Locations vs. Texas
